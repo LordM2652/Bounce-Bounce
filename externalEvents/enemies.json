@@ -455,6 +455,7 @@
       "colorG": 176,
       "colorR": 74,
       "creationTime": 0,
+      "folded": true,
       "name": "Windy Boss",
       "source": "",
       "type": "BuiltinCommonInstructions::Group",
@@ -926,7 +927,7 @@
               "parameters": [
                 "Windy_Dog",
                 "Health",
-                "25",
+                "10",
                 "no",
                 "no",
                 ""
